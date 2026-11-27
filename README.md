@@ -6,10 +6,12 @@ Selamat datang di repositori belajar **Cisco Networking Dasar**. Repositori ini 
 
 ## 📌 Silabus & Struktur Materi
 
-### 📂 [01. Foundational & Device Management (Layer 1)](./01-Foundational-Management/)
+### 📂 [01. Foundational & Device Management (Layer 1 / Hardware)](./01-Foundational-Management/)
 * [01 - Remote Console & Basic Commands](./01-Foundational-Management/01-console-basic-command.md)
 * [02 - Remote Perangkat (SSH & Telnet)](./01-Foundational-Management/02-remote-telnet-ssh.md)
 * [03 - Cheatsheet: OSI Layer, Media Transmisi & Jenis Pengiriman](./01-Foundational-Management/03-osi-transmission-cheatsheet.md)
+* [04 - Arsitektur Memori (ROM, Flash, RAM, NVRAM) & Ragam OS Cisco (IOS, IOS XE, IOS XR, NX-OS, ASA/FTD)](./01-Foundational-Management/04-cisco-os-memory-architecture.md)
+* [05 - Prosedur Password Recovery Router & Switch (Tanpa Hilang Konfigurasi)](./01-Foundational-Management/05-password-recovery-router-switch.md)
 
 ### 📂 [02. Layer 2 Switching](./02-Layer-2-Switching/)
 * [01 - ARP & Broadcast Domain](./02-Layer-2-Switching/01-arp-broadcast-domain.md)
